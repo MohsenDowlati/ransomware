@@ -64,10 +64,4 @@ Keep `theKey.key` secure. Losing it means losing the ability to decrypt the file
 - They do not provide safe key recovery, confirmation prompts, backups, or
   user-controlled scope.
 
-## License
-
-No license is currently specified. Check with the repository owner before reuse or redistribution.
-
-## Author
-
-Created by [Mohsen Dowlati](https://github.com/MohsenDowlati).
+## This Shit is Cooked By MOHSEN.
